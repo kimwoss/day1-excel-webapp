@@ -1,0 +1,4 @@
+{
+  "name": "day1-excel-webapp",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
