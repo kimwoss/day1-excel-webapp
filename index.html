@@ -133,113 +133,221 @@
   <div class="hero-content">
     <div class="hero-eyebrow">
       <span class="hero-eyebrow-line"></span>
-      <span class="hero-eyebrow-text">OVERSEAS CORPORATION PERFORMANCE DASHBOARD</span>
+      <span class="hero-eyebrow-text">INTEGRATED MANAGEMENT DASHBOARD</span>
     </div>
-    <h1 class="hero-title">해외법인 실적 대시보드<br><span class="hero-title-sub">Overseas Corporation Dashboard</span></h1>
-    <p class="hero-desc">엑셀 파일 업로드만으로 해외법인 매출·영업이익·지역별 현황을 즉시 시각화합니다.</p>
+    <h1 class="hero-title">통합 경영 현황<br><span class="hero-title-sub">2026 운영 리포트</span></h1>
+    <p class="hero-desc">광양터미널 · 발전 · 글로벌 트레이딩 · 해외법인 — 네 개 핵심 사업 영역의 운영 성과를 단일 화면에서 조망합니다.</p>
   </div>
 
   <div class="hero-kpi-strip" role="region" aria-label="핵심 KPI 요약">
     <div class="hero-kpi-cell">
-      <div class="hero-kpi-num pi-num" id="hKpiRev">—</div>
-      <div class="hero-kpi-label">총 매출</div>
+      <div class="hero-kpi-num pi-num">89.1<span class="hero-kpi-unit">%</span></div>
+      <div class="hero-kpi-label">광양터미널 평균 가동률</div>
     </div>
     <div class="hero-kpi-cell">
-      <div class="hero-kpi-num pi-num" id="hKpiProfit">—</div>
-      <div class="hero-kpi-label">총 영업이익</div>
+      <div class="hero-kpi-num pi-num">69.3<span class="hero-kpi-unit">TWh</span></div>
+      <div class="hero-kpi-label">연간 발전량 (32개 발전소)</div>
     </div>
     <div class="hero-kpi-cell">
-      <div class="hero-kpi-num pi-num" id="hKpiMargin">—</div>
-      <div class="hero-kpi-label">평균 영업이익률</div>
+      <div class="hero-kpi-num pi-num">$34.0<span class="hero-kpi-unit">B</span></div>
+      <div class="hero-kpi-label">트레이딩 총 거래액</div>
     </div>
     <div class="hero-kpi-cell">
-      <div class="hero-kpi-num pi-num" id="hKpiCount">—</div>
-      <div class="hero-kpi-label">법인 수</div>
+      <div class="hero-kpi-num pi-num">120<span class="hero-kpi-unit">개</span></div>
+      <div class="hero-kpi-label">글로벌 해외법인</div>
     </div>
   </div>
 </header>
 
 <main>
 
-<!-- ===== UPLOAD ===== -->
-<section class="section" style="padding-top:52px;">
-  <div style="max-width:680px;margin:0 auto;text-align:center;">
-    <div style="border:1.5px dashed #2a2a2a;border-radius:8px;padding:44px 36px;background:#0f0f0f;">
-      <div style="font-size:40px;margin-bottom:18px;">📊</div>
-      <p style="font-size:16px;color:#e0e0e0;font-weight:500;margin-bottom:8px;">해외법인 실적 엑셀 파일을 업로드하세요</p>
-      <p style="font-size:12px;color:#666;margin-bottom:28px;">법인명 · 지역 · 분기 · 매출 · 영업이익 컬럼이 포함된 .xlsx / .xls / .csv 파일</p>
-      <label for="excelInput" style="display:inline-block;padding:11px 32px;background:#c8a96e;color:#080808;font-size:13px;font-weight:700;border-radius:4px;cursor:pointer;letter-spacing:0.04em;">파일 선택</label>
-      <input type="file" id="excelInput" accept=".xlsx,.xls,.csv" style="display:none">
-      <p id="uploadStatus" style="margin-top:16px;font-size:12px;color:#c8a96e;min-height:18px;"></p>
+  <!-- ===== SECTION 01 — TERMINAL ===== -->
+  <section id="sec-terminal" class="section" aria-labelledby="terminal-title">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">01 — TERMINAL OPERATIONS</div>
+        <h2 id="terminal-title" class="section-title">광양터미널 운영 현황</h2>
+      </div>
+      <div class="section-meta">4개 구역 · 6개 탱크<br>2026 연간 누계</div>
     </div>
-  </div>
-</section>
+    <div class="section-divider"></div>
 
-<!-- ===== KPI CARDS ===== -->
-<section class="section" style="padding-top:40px;">
-  <div class="section-divider"></div>
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;">
-    <div class="kpi-card">
-      <div class="kpi-label">총 매출</div>
-      <div class="kpi-val pi-num" id="kpiRevenue" style="font-size:26px;margin:10px 0 4px;">—</div>
-      <div id="kpiRevenueSub" style="font-size:11px;color:#555;">파일 업로드 후 표시</div>
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">20,543<span class="kpi-unit">천톤</span></div>
+        <div class="kpi-label">연간 저장량</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">14,636<span class="kpi-unit">천톤</span></div>
+        <div class="kpi-label">연간 송출량</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">109,343<span class="kpi-unit">톤</span></div>
+        <div class="kpi-label">연간 벙커링 물량</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">89.1<span class="kpi-unit">%</span></div>
+        <div class="kpi-label">평균 가동률</div>
+      </div>
     </div>
-    <div class="kpi-card">
-      <div class="kpi-label">총 영업이익</div>
-      <div class="kpi-val pi-num" id="kpiProfit" style="font-size:26px;margin:10px 0 4px;">—</div>
-      <div id="kpiProfitSub" style="font-size:11px;color:#555;">파일 업로드 후 표시</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-label">평균 영업이익률</div>
-      <div class="kpi-val pi-num" id="kpiMargin" style="font-size:26px;margin:10px 0 4px;">—</div>
-      <div id="kpiMarginSub" style="font-size:11px;color:#555;">파일 업로드 후 표시</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-label">법인 수</div>
-      <div class="kpi-val pi-num" id="kpiCount" style="font-size:26px;margin:10px 0 4px;">—</div>
-      <div id="kpiCountSub" style="font-size:11px;color:#555;">파일 업로드 후 표시</div>
-    </div>
-  </div>
-</section>
 
-<!-- ===== CHARTS ===== -->
-<section class="section" style="padding-top:40px;">
-  <div class="section-divider"></div>
-  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;">
-    <div class="chart-card">
-      <div class="chart-title">지역별 매출</div>
-      <div class="chart-wrap" style="height:260px;"><canvas id="chRegion"></canvas></div>
+    <div class="chart-grid-2" style="grid-template-columns: 1fr 1.4fr;">
+      <div class="chart-card">
+        <div class="chart-title">구역별 가동률 (%)</div>
+        <div class="chart-wrap" style="height: 240px;"><canvas id="chTermUtil" aria-label="구역별 가동률 차트"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">구역별 저장량 · 송출량 (천톤)</div>
+        <div class="chart-wrap" style="height: 240px;"><canvas id="chTermVol" aria-label="구역별 저장량 송출량 차트"></canvas></div>
+      </div>
     </div>
-    <div class="chart-card">
-      <div class="chart-title">분기별 매출 추이</div>
-      <div class="chart-wrap" style="height:260px;"><canvas id="chQuarter"></canvas></div>
-    </div>
-    <div class="chart-card">
-      <div class="chart-title">법인별 영업이익 (상위 10)</div>
-      <div class="chart-wrap" style="height:260px;"><canvas id="chCorp"></canvas></div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- ===== DATA TABLE ===== -->
-<section class="section" style="padding:40px 0 80px;">
-  <div class="section-divider"></div>
-  <div class="table-card">
-    <div class="table-header">
-      <span class="table-title">원본 데이터</span>
-      <input type="text" id="searchInput" placeholder="법인명 · 지역 검색..." oninput="filterTable()"
-        style="background:#161616;border:1px solid #2a2a2a;color:#e0e0e0;padding:7px 14px;border-radius:4px;font-size:12px;outline:none;width:240px;">
+  <!-- ===== SECTION 02 — POWER ===== -->
+  <section id="sec-power" class="section" style="padding-top: 60px;" aria-labelledby="power-title">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">02 — POWER GENERATION</div>
+        <h2 id="power-title" class="section-title">발전 사업 운영 현황</h2>
+      </div>
+      <div class="section-meta">LNG · 부생가스 · 재생 · 수소혼소 · ESS<br>32개 발전소</div>
     </div>
-    <div style="overflow-x:auto;">
-      <table id="dataTable" style="display:none;">
-        <thead id="tableHead"></thead>
-        <tbody id="tableBody"></tbody>
-      </table>
-    </div>
-    <p id="tableEmpty" style="text-align:center;color:#555;font-size:13px;padding:48px 0;">엑셀 파일을 업로드하면 데이터가 표시됩니다</p>
-  </div>
-</section>
+    <div class="section-divider"></div>
 
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">69,325<span class="kpi-unit">천MWh</span></div>
+        <div class="kpi-label">연간 발전량</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">10,616<span class="kpi-unit">MW</span></div>
+        <div class="kpi-label">총 설비용량</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">23.7<span class="kpi-unit">백만tCO₂</span></div>
+        <div class="kpi-label">연간 온실가스 배출</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">62.8<span class="kpi-unit">%</span></div>
+        <div class="kpi-label">평균 가동률</div>
+      </div>
+    </div>
+
+    <div class="chart-grid-2" style="grid-template-columns: 1fr 1.4fr;">
+      <div class="chart-card" style="position: relative;">
+        <div class="chart-title">사업유형별 발전량 비중</div>
+        <div class="chart-wrap" style="height: 250px;">
+          <canvas id="chPowMix" aria-label="사업유형별 발전량 비중 도넛 차트"></canvas>
+          <div id="doughnut-center" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;">
+            <div class="pi-num" style="font-size:24px;font-weight:500;color:#c8a96e;">69.3<span style="font-size:12px;color:#777;">TWh</span></div>
+            <div style="font-size:10px;color:#666;letter-spacing:0.08em;margin-top:2px;">TOTAL</div>
+          </div>
+        </div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">사업유형별 평균 가동률 (%)</div>
+        <div class="chart-wrap" style="height: 250px;"><canvas id="chPowUtil" aria-label="사업유형별 평균 가동률 차트"></canvas></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 03 — TRADING ===== -->
+  <section id="sec-trade" class="section" style="padding-top: 60px;" aria-labelledby="trade-title">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">03 — GLOBAL TRADING</div>
+        <h2 id="trade-title" class="section-title">글로벌 트레이딩 현황</h2>
+      </div>
+      <div class="section-meta">철강 · 에너지 · 모빌리티 · 식량 · 바이오<br>200건 거래</div>
+    </div>
+    <div class="section-divider"></div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">$34.0<span class="kpi-unit">B</span></div>
+        <div class="kpi-label">총 거래액 (USD)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">200<span class="kpi-unit">건</span></div>
+        <div class="kpi-label">총 거래 건수</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">2.94<span class="kpi-unit">백만톤</span></div>
+        <div class="kpi-label">총 거래 물량</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">5.51<span class="kpi-unit">%</span></div>
+        <div class="kpi-label">평균 이익률</div>
+      </div>
+    </div>
+
+    <div class="chart-grid-2" style="grid-template-columns: 1.4fr 1fr;">
+      <div class="chart-card">
+        <div class="chart-title">사업부문별 거래액 (백만 USD)</div>
+        <div class="chart-wrap" style="height: 250px;"><canvas id="chTradeAmt" aria-label="사업부문별 거래액 차트"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">사업부문별 평균 이익률 (%)</div>
+        <div class="chart-wrap" style="height: 250px;"><canvas id="chTradeMargin" aria-label="사업부문별 평균 이익률 차트"></canvas></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SECTION 04 — OVERSEAS ===== -->
+  <section id="sec-overseas" class="section" style="padding: 60px 0 40px;" aria-labelledby="overseas-title">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">04 — GLOBAL SUBSIDIARIES</div>
+        <h2 id="overseas-title" class="section-title">해외법인 실적 현황</h2>
+      </div>
+      <div class="section-meta">7개 지역 · 120개 법인<br>2026 연간 실적</div>
+    </div>
+    <div class="section-divider"></div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">18.2<span class="kpi-unit">조원</span></div>
+        <div class="kpi-label">글로벌 연 매출</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">9,330<span class="kpi-unit">억원</span></div>
+        <div class="kpi-label">글로벌 영업이익</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">5.13<span class="kpi-unit">%</span></div>
+        <div class="kpi-label">평균 영업이익률</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val pi-num">14,286<span class="kpi-unit">명</span></div>
+        <div class="kpi-label">총 임직원 (추정)</div>
+      </div>
+    </div>
+
+    <div class="chart-grid-2" style="grid-template-columns: 1fr 1.5fr; align-items: start;">
+      <div class="chart-card">
+        <div class="chart-title">지역별 연 매출 (조원)</div>
+        <div class="chart-wrap" style="height: 320px;"><canvas id="chRegion" aria-label="지역별 연 매출 차트"></canvas></div>
+      </div>
+      <div class="table-card">
+        <div class="table-header">
+          <div class="table-title">주요 법인 매출 상위 15</div>
+          <div class="table-unit">단위: 매출/이익 백만원</div>
+        </div>
+        <table aria-label="주요 법인 Top 15">
+          <thead>
+            <tr>
+              <th>법인</th>
+              <th>국가</th>
+              <th class="right">연매출</th>
+              <th class="right">영업이익</th>
+              <th class="center">등급</th>
+            </tr>
+          </thead>
+          <tbody id="corp-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
 </main>
 
 <!-- ===== FOOTER ===== -->
@@ -268,190 +376,208 @@
 //# sourceMappingURL=chart.umd.min.js.map
 
 </script>
-<script src="https://cdn.sheetjs.com/xlsx-0.20.2/package/dist/xlsx.full.min.js"></script>
 <script>
-const GOLD = '#c8a96e';
-const GOLD_DIM = 'rgba(200,169,110,0.55)';
-const CHART_OPT = {
-  responsive: true,
-  maintainAspectRatio: false,
-  plugins: {
-    legend: { display: false },
-    tooltip: { backgroundColor: '#1a1a1a', titleColor: '#c8a96e', bodyColor: '#e0e0e0', borderColor: '#2a2a2a', borderWidth: 1 }
-  },
-  scales: {
-    x: { ticks: { color: '#666', font: { size: 10 } }, grid: { color: '#161616' } },
-    y: { ticks: { color: '#666', font: { size: 10 } }, grid: { color: '#161616' } }
-  }
-};
+(function() {
+  'use strict';
 
-let chRegion, chQuarter, chCorp;
+  // ── Data ──────────────────────────────────────────────────────────────
+  const TOP_CORPS = [
+    {name:'SINGAPORE PTE',      country:'싱가포르',   rev:390230, profit:24878, grade:'A'},
+    {name:'SOUTH AFRICA',       country:'남아공',     rev:380137, profit:25861, grade:'A+'},
+    {name:'TURKEY',             country:'튀르키예',   rev:377989, profit:27900, grade:'A'},
+    {name:'UK LTD',             country:'영국',       rev:368741, profit:23868, grade:'A'},
+    {name:'ARGENTINA',          country:'아르헨티나', rev:365004, profit:24404, grade:'A'},
+    {name:'MEXICO',             country:'멕시코',     rev:350630, profit:20207, grade:'A'},
+    {name:'EGYPT',              country:'이집트',     rev:336837, profit:22831, grade:'A+'},
+    {name:'INDIA',              country:'인도',       rev:322905, profit:18602, grade:'A'},
+    {name:'SHANGHAI',           country:'중국',       rev:289978, profit:21238, grade:'A'},
+    {name:'MEXICO E-MOBILITY',  country:'멕시코',     rev:285536, profit:10543, grade:'A+'},
+    {name:'KAZAKHSTAN',         country:'카자흐스탄', rev:283681, profit:19838, grade:'A'},
+    {name:'ITALIA',             country:'이탈리아',   rev:278534, profit:18473, grade:'A'},
+    {name:'SAUDI ARABIA',       country:'사우디',     rev:253747, profit:12208, grade:'A'},
+    {name:'FRANCE',             country:'프랑스',     rev:241006, profit:10419, grade:'A'},
+    {name:'AMERICA',            country:'미국',       rev:231056, profit:14969, grade:'A+'},
+  ];
 
-function initCharts() {
-  chRegion = new Chart(document.getElementById('chRegion'), {
-    type: 'bar',
-    data: { labels: [], datasets: [{ data: [], backgroundColor: GOLD_DIM, hoverBackgroundColor: GOLD, borderRadius: 3 }] },
-    options: { ...CHART_OPT }
+  // ── Table ─────────────────────────────────────────────────────────────
+  const tbody = document.getElementById('corp-tbody');
+  const fmt = n => n.toLocaleString('ko-KR');
+  const gradeColor = g => g === 'A+' ? '#7fb89a' : '#c8a96e';
+
+  TOP_CORPS.forEach(c => {
+    const tr = document.createElement('tr');
+    tr.className = 'corp-row';
+    tr.innerHTML = `
+      <td class="corp-name">${c.name}</td>
+      <td>${c.country}</td>
+      <td class="right pi-num">${fmt(c.rev)}</td>
+      <td class="profit pi-num">${fmt(c.profit)}</td>
+      <td class="center"><span style="font-size:10px;font-weight:500;color:${gradeColor(c.grade)};">${c.grade}</span></td>
+    `;
+    tbody.appendChild(tr);
   });
-  chQuarter = new Chart(document.getElementById('chQuarter'), {
-    type: 'line',
-    data: { labels: [], datasets: [{ data: [], borderColor: GOLD, backgroundColor: 'rgba(200,169,110,0.1)', tension: 0.4, pointBackgroundColor: GOLD, pointRadius: 4, fill: true }] },
-    options: { ...CHART_OPT }
-  });
-  const corpOpt = JSON.parse(JSON.stringify(CHART_OPT));
-  corpOpt.indexAxis = 'y';
-  delete corpOpt.scales;
-  corpOpt.scales = {
-    x: { ticks: { color: '#666', font: { size: 10 } }, grid: { color: '#161616' } },
-    y: { ticks: { color: '#666', font: { size: 9 } }, grid: { color: '#161616' } }
+
+  // ── Charts ────────────────────────────────────────────────────────────
+  const GOLD      = '#c8a96e';
+  const GOLD_DIM  = 'rgba(200,169,110,0.55)';
+  const GRID      = 'rgba(255,255,255,0.05)';
+  const TXT       = '#888';
+
+  Chart.defaults.font.family = "-apple-system, 'Noto Sans KR', sans-serif";
+  Chart.defaults.color       = TXT;
+  Chart.defaults.font.size   = 11;
+
+  const tip = {
+    backgroundColor: '#161616',
+    borderColor:     'rgba(200,169,110,0.4)',
+    borderWidth:     1,
+    titleColor:      '#f0f0f0',
+    bodyColor:       '#c8a96e',
+    padding:         10,
+    cornerRadius:    2,
+    displayColors:   false,
   };
-  chCorp = new Chart(document.getElementById('chCorp'), {
-    type: 'bar',
-    data: { labels: [], datasets: [{ data: [], backgroundColor: GOLD_DIM, hoverBackgroundColor: GOLD, borderRadius: 3 }] },
-    options: corpOpt
-  });
-}
 
-const COL_MAP = {
-  corp:    ['법인명','법인','회사명','회사','corp','company','name'],
-  region:  ['지역','지역명','region','area','국가'],
-  quarter: ['분기','quarter','기간','period','년도','연도','q1','q2','q3','q4'],
-  revenue: ['매출','매출액','revenue','sales','매출(억)','매출(백만)'],
-  profit:  ['영업이익','영업이익(억)','영업이익(백만)','profit','operating profit','op profit']
-};
-
-function findCol(headers, candidates) {
-  const h = headers.map(x => String(x).trim().toLowerCase());
-  for (const c of candidates) {
-    const idx = h.findIndex(x => x.includes(c.toLowerCase()));
-    if (idx >= 0) return idx;
-  }
-  return -1;
-}
-
-function fmt(n) {
-  if (Math.abs(n) >= 1e12) return (n/1e12).toFixed(1) + '조';
-  if (Math.abs(n) >= 1e8)  return (n/1e8).toFixed(0) + '억';
-  if (Math.abs(n) >= 1e6)  return (n/1e6).toFixed(1) + 'M';
-  if (Math.abs(n) >= 1e4)  return (n/1e4).toFixed(0) + '만';
-  return n.toLocaleString();
-}
-
-function processData(headers, rows) {
-  const colCorp    = findCol(headers, COL_MAP.corp);
-  const colRegion  = findCol(headers, COL_MAP.region);
-  const colQuarter = findCol(headers, COL_MAP.quarter);
-  const colRev     = findCol(headers, COL_MAP.revenue);
-  const colProfit  = findCol(headers, COL_MAP.profit);
-
-  const revenues = rows.map(r => Number(r[colRev])    || 0);
-  const profits  = rows.map(r => Number(r[colProfit]) || 0);
-  const totalRev    = revenues.reduce((a,b) => a+b, 0);
-  const totalProfit = profits.reduce((a,b) => a+b, 0);
-  const margin      = totalRev > 0 ? (totalProfit / totalRev * 100) : 0;
-  const corpSet     = colCorp >= 0 ? new Set(rows.map(r => r[colCorp])) : new Set();
-
-  // KPI 카드 + 히어로 스트립 업데이트
-  const revText    = colRev    >= 0 ? fmt(totalRev)    : '—';
-  const profText   = colProfit >= 0 ? fmt(totalProfit) : '—';
-  const margText   = (colRev >= 0 && colProfit >= 0) ? margin.toFixed(1) + '%' : '—';
-  const countText  = corpSet.size > 0 ? corpSet.size + '개' : rows.length + '행';
-
-  document.getElementById('kpiRevenue').textContent  = revText;
-  document.getElementById('kpiRevenueSub').textContent = colRev >= 0 ? '업로드 기준 합계' : '컬럼을 찾을 수 없음';
-  document.getElementById('kpiProfit').textContent   = profText;
-  document.getElementById('kpiProfitSub').textContent  = colProfit >= 0 ? '업로드 기준 합계' : '컬럼을 찾을 수 없음';
-  document.getElementById('kpiMargin').textContent   = margText;
-  document.getElementById('kpiMarginSub').textContent  = (colRev >= 0 && colProfit >= 0) ? '전체 평균 이익률' : '컬럼을 찾을 수 없음';
-  document.getElementById('kpiCount').textContent    = countText;
-  document.getElementById('kpiCountSub').textContent   = corpSet.size > 0 ? '업로드 법인 수' : '데이터 행 수';
-
-  ['hKpiRev','hKpiProfit','hKpiMargin','hKpiCount'].forEach((id, i) => {
-    const el = document.getElementById(id);
-    if (el) el.textContent = [revText, profText, margText, countText][i];
+  const scale = (extra = {}) => ({
+    grid:   { color: GRID, drawBorder: false },
+    ticks:  { color: TXT, font: { size: 11 } },
+    border: { display: false },
+    ...extra,
   });
 
-  // 차트 1: 지역별 매출
-  if (colRegion >= 0 && colRev >= 0) {
-    const map = {};
-    rows.forEach(r => { const k = r[colRegion] || '기타'; map[k] = (map[k]||0) + (Number(r[colRev])||0); });
-    const labels = Object.keys(map), data = labels.map(k => map[k]);
-    chRegion.data.labels = labels;
-    chRegion.data.datasets[0].data = data;
-    chRegion.update();
-  }
-
-  // 차트 2: 분기별 매출 추이
-  if (colQuarter >= 0 && colRev >= 0) {
-    const map = {};
-    rows.forEach(r => { const k = String(r[colQuarter]||'기타'); map[k] = (map[k]||0) + (Number(r[colRev])||0); });
-    const labels = Object.keys(map).sort(), data = labels.map(k => map[k]);
-    chQuarter.data.labels = labels;
-    chQuarter.data.datasets[0].data = data;
-    chQuarter.update();
-  }
-
-  // 차트 3: 법인별 영업이익 Top 10
-  if (colCorp >= 0 && colProfit >= 0) {
-    const map = {};
-    rows.forEach(r => { const k = r[colCorp]||'기타'; map[k] = (map[k]||0) + (Number(r[colProfit])||0); });
-    const sorted = Object.entries(map).sort((a,b) => b[1]-a[1]).slice(0,10);
-    chCorp.data.labels = sorted.map(x => x[0]);
-    chCorp.data.datasets[0].data = sorted.map(x => x[1]);
-    chCorp.update();
-  }
-
-  renderTable(rows, headers);
-}
-
-let _allRows = [], _allHeaders = [];
-
-function renderTable(rows, headers) {
-  _allRows = rows; _allHeaders = headers;
-  const head  = document.getElementById('tableHead');
-  const body  = document.getElementById('tableBody');
-  const table = document.getElementById('dataTable');
-  const empty = document.getElementById('tableEmpty');
-
-  head.innerHTML = '<tr>' + headers.map(h => `<th>${h}</th>`).join('') + '</tr>';
-  body.innerHTML = rows.map(row =>
-    '<tr>' + headers.map((_,i) => `<td>${row[i] ?? ''}</td>`).join('') + '</tr>'
-  ).join('');
-  table.style.display = '';
-  empty.style.display = 'none';
-}
-
-function filterTable() {
-  const q = document.getElementById('searchInput').value.toLowerCase();
-  document.getElementById('tableBody').querySelectorAll('tr').forEach(row => {
-    row.style.display = row.textContent.toLowerCase().includes(q) ? '' : 'none';
-  });
-}
-
-document.getElementById('excelInput').addEventListener('change', function(e) {
-  const file = e.target.files[0];
-  if (!file) return;
-  const status = document.getElementById('uploadStatus');
-  status.textContent = '파일 읽는 중...';
-  const reader = new FileReader();
-  reader.onload = function(ev) {
-    try {
-      const wb   = XLSX.read(ev.target.result, { type: 'array' });
-      const ws   = wb.Sheets[wb.SheetNames[0]];
-      const data = XLSX.utils.sheet_to_json(ws, { header: 1, defval: '' });
-      if (data.length < 2) { status.textContent = '데이터가 없습니다.'; return; }
-      const headers = data[0].map(String);
-      const rows    = data.slice(1).filter(r => r.some(c => c !== ''));
-      processData(headers, rows);
-      status.textContent = `✓ ${file.name} — ${rows.length}행 로드 완료`;
-    } catch(err) {
-      status.textContent = '파일 읽기 오류: ' + err.message;
-    }
+  const goldGrad = ctx => {
+    const g = ctx.chart.ctx.createLinearGradient(0, 0, 0, 260);
+    g.addColorStop(0, 'rgba(200,169,110,0.85)');
+    g.addColorStop(1, 'rgba(200,169,110,0.2)');
+    return g;
   };
-  reader.readAsArrayBuffer(file);
-});
 
-initCharts();
+  // 01 Terminal — utilization (horizontal bar)
+  new Chart(document.getElementById('chTermUtil'), {
+    type: 'bar',
+    data: {
+      labels: ['1구역','2구역','3구역','4구역'],
+      datasets: [{ data: [89.5,88.1,87.0,91.8], backgroundColor: GOLD_DIM, hoverBackgroundColor: GOLD, borderRadius: 2, barThickness: 22 }],
+    },
+    options: {
+      indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { display: false }, tooltip: { ...tip, callbacks: { label: c => c.parsed.x + '%' } } },
+      scales: {
+        x: scale({ min: 80, max: 95, ticks: { color: TXT, callback: v => v + '%' } }),
+        y: scale({ grid: { display: false } }),
+      },
+    },
+  });
+
+  // 01 Terminal — volume (grouped bar)
+  new Chart(document.getElementById('chTermVol'), {
+    type: 'bar',
+    data: {
+      labels: ['1구역','2구역','3구역','4구역'],
+      datasets: [
+        { label:'저장량', data:[5320,4907,5779,4537], backgroundColor: GOLD,  borderRadius:2, barPercentage:0.7 },
+        { label:'송출량', data:[3801,3502,4115,3218], backgroundColor:'rgba(200,169,110,0.3)', borderRadius:2, barPercentage:0.7 },
+      ],
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { position:'top', align:'end', labels:{ color:TXT, boxWidth:10, boxHeight:10, font:{ size:11 } } }, tooltip: tip },
+      scales: {
+        x: scale({ grid: { display: false } }),
+        y: scale(),
+      },
+    },
+  });
+
+  // 02 Power — generation mix (doughnut)
+  new Chart(document.getElementById('chPowMix'), {
+    type: 'doughnut',
+    data: {
+      labels: ['LNG','부생가스','재생','수소혼소','ESS'],
+      datasets: [{
+        data: [55353,3201,3694,6159,918],
+        backgroundColor: ['#c8a96e','#9a8554','#6e6e6e','#4f6e8a','#3a4a55'],
+        borderColor: '#0f0f0f', borderWidth: 2, hoverOffset: 6,
+      }],
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false, cutout: '68%',
+      plugins: {
+        legend: { position:'bottom', labels:{ color:TXT, boxWidth:9, boxHeight:9, padding:12, font:{ size:11 } } },
+        tooltip: { ...tip, callbacks: { label: c => c.label + ': ' + c.parsed.toLocaleString() + ' 천MWh' } },
+      },
+    },
+  });
+
+  // 02 Power — utilization (bar)
+  new Chart(document.getElementById('chPowUtil'), {
+    type: 'bar',
+    data: {
+      labels: ['LNG','부생가스','재생','수소혼소','ESS'],
+      datasets: [{ data:[83.8,87.4,25.0,76.6,41.2], backgroundColor: goldGrad, borderRadius:2, barThickness:32 }],
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend:{ display:false }, tooltip:{ ...tip, callbacks:{ label: c => c.parsed.y + '%' } } },
+      scales: {
+        x: scale({ grid:{ display:false } }),
+        y: scale({ min:0, max:100, ticks:{ color:TXT, callback: v => v + '%' } }),
+      },
+    },
+  });
+
+  // 03 Trading — amount (horizontal bar)
+  new Chart(document.getElementById('chTradeAmt'), {
+    type: 'bar',
+    data: {
+      labels: ['에너지','모빌리티','철강','식량','바이오'],
+      datasets: [{ data:[23422,5040,298,169,87], backgroundColor: GOLD_DIM, hoverBackgroundColor: GOLD, borderRadius:2, barThickness:24 }],
+    },
+    options: {
+      indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+      plugins: { legend:{ display:false }, tooltip:{ ...tip, callbacks:{ label: c => '$' + c.parsed.x.toLocaleString() + 'M' } } },
+      scales: {
+        x: scale({ ticks:{ color:TXT, callback: v => '$' + (v >= 1000 ? (v/1000).toFixed(0) + 'B' : v + 'M') } }),
+        y: scale({ grid:{ display:false } }),
+      },
+    },
+  });
+
+  // 03 Trading — margin (bar)
+  new Chart(document.getElementById('chTradeMargin'), {
+    type: 'bar',
+    data: {
+      labels: ['철강','에너지','모빌리티','식량','바이오'],
+      datasets: [{ data:[6.25,2.14,10.91,3.91,4.36], backgroundColor: goldGrad, borderRadius:2, barThickness:26 }],
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend:{ display:false }, tooltip:{ ...tip, callbacks:{ label: c => c.parsed.y + '%' } } },
+      scales: {
+        x: scale({ grid:{ display:false } }),
+        y: scale({ min:0, ticks:{ color:TXT, callback: v => v + '%' } }),
+      },
+    },
+  });
+
+  // 04 Overseas — regional revenue (horizontal bar)
+  new Chart(document.getElementById('chRegion'), {
+    type: 'bar',
+    data: {
+      labels: ['아시아','유럽','중남미','중동','북미','대양주','아프리카'],
+      datasets: [{ data:[7.14,3.70,2.54,1.44,1.28,1.02,1.07], backgroundColor: GOLD_DIM, hoverBackgroundColor: GOLD, borderRadius:2, barThickness:24 }],
+    },
+    options: {
+      indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+      plugins: { legend:{ display:false }, tooltip:{ ...tip, callbacks:{ label: c => c.parsed.x + ' 조원' } } },
+      scales: {
+        x: scale({ ticks:{ color:TXT, callback: v => v + '조' } }),
+        y: scale({ grid:{ display:false } }),
+      },
+    },
+  });
+
+})();
 </script>
 </body>
 </html>
